@@ -8,6 +8,10 @@
       self.nixosModules.users
       self.nixosModules.packages
       self.nixosModules.displayManager
+
+      self.nixosModules.hjem
+      
+      self.nixosModules.hyprland
       self.nixosModules.obs
     ];
     nixpkgs.config.allowUnfree = true;

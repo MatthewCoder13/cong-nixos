@@ -3,6 +3,7 @@
     imports = [
       self.nixosModules.zboriv-nixosHardware
 
+      self.nixosModules.audio
     ];
     nixpkgs.config.allowUnfree = true;
 

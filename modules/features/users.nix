@@ -2,7 +2,11 @@
   flake.nixosModules.users = { pkgs, ... }: {
     users.users.zboriv = {
       isNormalUser = true;
-      extraGroups = [ "wheel" ];
+      extraGroups = [
+        "wheel"
+        "networkmanager"
+        "video"
+      ];
       home = "/home/zboriv";
       initialPassword = "12345";
     };

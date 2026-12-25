@@ -4,6 +4,7 @@
       self.nixosModules.zboriv-nixosHardware
 
       self.nixosModules.audio
+      self.nixosModules.networking
     ];
     nixpkgs.config.allowUnfree = true;
 

@@ -6,6 +6,7 @@
       self.nixosModules.audio
       self.nixosModules.networking
       self.nixosModules.users
+      self.nixosModules.packages
     ];
     nixpkgs.config.allowUnfree = true;
 

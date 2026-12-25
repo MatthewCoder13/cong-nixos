@@ -7,6 +7,7 @@
       self.nixosModules.networking
       self.nixosModules.users
       self.nixosModules.packages
+      self.nixosModules.obs
     ];
     nixpkgs.config.allowUnfree = true;
 
